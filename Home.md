@@ -1,1 +1,1 @@
-Welcome to the NM-Gift-registry-and-Wishlist wiki!
+Welcome to the NM Gift Registry and Wishlist WordPress plugin documentation.
