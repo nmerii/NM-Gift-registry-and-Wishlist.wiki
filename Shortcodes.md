@@ -1,4 +1,4 @@
-``Below are the available plugin shortcodes:
+Below are the available plugin shortcodes:
 
 * `[nmgr_wishlist]`
 * `[nmgr_archive]`
