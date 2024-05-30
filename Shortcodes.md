@@ -6,7 +6,8 @@ Below are the available plugin shortcodes:
 * `[nmgr_search_form]`
 * `[nmgr_search_results]`
 * `[nmgr_add_to_wishlist]`
-
+  
+&nbsp;  
 ## [nmgr_wishlist]
 `[nmgr_wishlist id=1]`
 
@@ -15,8 +16,7 @@ Displays specific content for a wishlist such as profile information, items, ima
 Attributes accepted:
 * id: The id of the wishlist. If left blank the plugin attempts to get the id from the global wishlist variable, post object, or database.
 
-
-
+&nbsp;  
 ## [nmgr_archive]
 `[nmgr_archive show_header=true show_title=true show_results_count=true title='']`
 
@@ -28,7 +28,7 @@ Attributes accepted:
 * **show_results_count:** Whether to show the number of results found and the page number in the header. The value should be true or false. Default is true.
 * **title:** Set a custom title for the archive results. Uses default archive title if none is set.
 
-
+&nbsp;  
 ## [nmgr_add_to_wishlist]
 `[nmgr_add_to_wishlist id=2 type=wishlist]`
 
@@ -38,6 +38,7 @@ Attributes accepted:
 * **id:** The product id. If left blank the plugin attempts to get the id from the global product variable or post object.
 * **type:** The type of wishlist ot add the product to. Options are “gift-registry” or “wishlist”. If left blank, the plugin adds the product to the gift registry by default.
 
+&nbsp;  
 ## [nmgr_search]
 ## [nmgr_search_form]
 ## [nmgr_search_results]
