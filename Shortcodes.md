@@ -14,7 +14,7 @@ Below are the available plugin shortcodes:
 Displays specific content for a wishlist such as profile information, items, images and share links and allows users to add the wishlist items to the cart.
 
 Attributes accepted:
-* id: The id of the wishlist. If left blank the plugin attempts to get the id from the global wishlist variable, post object, or database.
+* **id:** The id of the wishlist. If left blank the plugin attempts to get the id from the global wishlist variable, post object, or database.
 
 &nbsp;  
 ## [nmgr_archive]
@@ -23,9 +23,9 @@ Attributes accepted:
 Displays the wishlist archive page showing all the published wishlists.
 
 Attributes accepted:
-* **show_header:** Whether to show the header above the archive results. The header includes the archive title such as Wishlists and the results count with page number such as 2 results found - page 2. The value should be true or false. Default is true.
-* **show_title:** Whether to show the archive title in the header. The value should be true or false. Default is true.
-* **show_results_count:** Whether to show the number of results found and the page number in the header. The value should be true or false. Default is true.
+* **show_header:** Whether to show the header above the archive results. The header includes the archive title such as `Wishlists` and the results count with page number such as `2 results found - page 2`. The value should be _true_ or _false_. Default is _true_.
+* **show_title:** Whether to show the archive title in the header. The value should be _true_ or _false_. Default is _true_.
+* **show_results_count:** Whether to show the number of results found and the page number in the header. The value should be _true_ or _false_. Default is _true_.
 * **title:** Set a custom title for the archive results. Uses default archive title if none is set.
 
 &nbsp;  
