@@ -31,7 +31,7 @@ To update the title and email of a wishlist with id 7:
 ```php
 $wishlist = nmgr_get_wishlist(7);
 
-//If necessary, check if the wishlist exists before updating it
+// If necessary, check if the wishlist exists before updating it
 if($wishlist) {
   $wishlist->set_title('My new title');
   $wishlist->set_email('email@emailcom');
@@ -47,11 +47,11 @@ To delete a wishlist with id 7.
 $wishlist = nmgr_get_wishlist(7);
 
 if($wishlist) {
-  //To trash the wishlist use this
+  // To trash the wishlist use this
   $wishlist->delete();
 
-  //To force delete the wishlist without moving it to the trash, use this instead
-  $wishlist->delete(true);
+  // To force delete the wishlist without moving it to the trash, use this instead
+  //$wishlist->delete(true);
 }
 ```
 
