@@ -41,4 +41,4 @@ Attributes accepted:
 ## [nmgr_search]
 ## [nmgr_search_form]
 ## [nmgr_search_results]
-See page.
+See [searching wishlists](https://github.com/nmerii/nm-gift-registry-and-wishlist/wiki/Searching-wishlists).
