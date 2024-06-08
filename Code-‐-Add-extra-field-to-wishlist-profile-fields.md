@@ -35,7 +35,7 @@ function my_nmgr_add_phone_field( $fields, $args ) {
         'prefix' => false, // Do not add the 'nmgr' prefix to the field name when saving to database
         'priority' => 55, // Place the phone field above the email field
         'show_in_settings' => false, // Do not show fields in plugin settings in admin backend.
-	'show_in_email' => true, // Show field in emails when wishlist details is shown
+        'show_in_email' => true, // Show field in emails when wishlist details is shown
     );
 
     return $fields;
