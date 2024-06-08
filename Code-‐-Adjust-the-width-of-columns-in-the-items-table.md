@@ -20,7 +20,7 @@ The **cost** column header is identified with the class `.nmgr_cost`. All the co
 * `nmgr_add_to_cart_button`
 * `nmgr_action_buttons`
 
-If for example we wanted to target the **product** title column and reduce it’s width to allow other columns to expand, we can use the css below:
+If for example we wanted to target the **product title** column and reduce it’s width to allow other columns to expand, we can use the css below:
 
 ```css
 .nmgr-items-table th.nmgr_title { width: 200px; }
