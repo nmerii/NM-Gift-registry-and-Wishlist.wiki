@@ -8,13 +8,25 @@ To solve this, all you need to do is to add some css to adjust the width of the 
 .nmgr-items-table th.nmgr_cost { min-width: 200px; }
 ```
 
-The **cost** column header is identified with the class `.nmgr_cost`. All the columns have their identifying classes. If for example we wanted to target the **product** title column and reduce it’s width to allow other columns to expand, we can use the css below:
+The **cost** column header is identified with the class `.nmgr_cost`. All the columns have their identifying classes as shown below.
+* `nmgr_checkbox`
+* `nmgr_thumbnail`
+* `nmgr_title`
+* `nmgr_cost`
+* `nmgr_quantity`
+* `nmgr_purchased_quantity`
+* `nmgr_favourite`
+* `nmgr_total_cost`
+* `nmgr_add_to_cart_button`
+* `nmgr_action_buttons`
+
+If for example we wanted to target the **product** title column and reduce it’s width to allow other columns to expand, we can use the css below:
 
 ```css
 .nmgr-items-table th.nmgr_title { width: 200px; }
 ```
 
-An alternative way is to make the entire content in the table smaller by adjusting the font-size using the css below:
+An alternative way to solve the problem is to make the entire content in the table smaller by adjusting the font-size using the css below:
 ```css
 .nmgr-items-table { font-size: .875em; }
 ```
