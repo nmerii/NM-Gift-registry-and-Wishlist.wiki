@@ -14,3 +14,7 @@ The **cost** column header is identified with the class `.nmgr_cost`. All the co
 .nmgr-items-table th.nmgr_title { width: 200px; }
 ```
 
+An alternative way is to make the entire content in the table smaller by adjusting the font-size using the css below:
+```css
+#nmgr_table_items { font-size: .875em; }
+```
