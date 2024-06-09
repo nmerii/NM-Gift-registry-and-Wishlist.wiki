@@ -10,22 +10,18 @@ The plugin comes with two images sizes, `nmgr_thumbnail` and `nmgr_medium` which
 If these image sizes don’t match with your theme, or for any other reason you want to change them, it is possible to set a custom size that would be used for the wishlist items. If for example you want to use the default image size woocommerce uses for products, `woocommerce_thumbnail`, you can do this:
 
 ```php
-add_filter( 'nmgr_item_view_image_size', 'set_nmgr_item_view_image_size' );
-
-function set_nmgr_item_view_image_size() {
-    return 'wocoommerce_thumbnail';
-}
+add_filter( 'nmgr_item_image_size', function () {
+	return 'wocoommerce_thumbnail';
+} );
 ```
 
 When using the pro version, if you want to set a custom image size when viewing the wishist items in a grid, you can do this:
 
 ```php
-add_filter( 'nmgr_item_view_image_size', 'set_nmgr_item_view_image_size', 10, 2 );
-
-function set_nmgr_item_view_image_size( $size, $view ) {
-    if ( 'grid' === $view->get_display()[ 'mode' ] ) {
-        return 'woocommerce_thumbnail';
-    }
-    return $size;
-}
+add_filter( 'nmgr_item_image_size', function ( $size, $table ) {
+	if ( $table->is_grid() ) {
+		$size = 'woocommerce_thumbnail';
+	}
+	return $size;
+}, 10, 2 );
 ```
