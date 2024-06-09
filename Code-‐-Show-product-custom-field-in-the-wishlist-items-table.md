@@ -7,22 +7,20 @@ The example below shows how to add a product custom field below the title of the
  * Show a product custom field below the product title in the
  * wishlist items table
  *
- * @param array $args Arguments supplied to the template
+ * @param \NMGR\Tables\ItemsTable $table The table object
  */
-function my_nmgr_show_item_custom_field( $args ) {
-    // The wishlist item object is usually in the $args array, let's get it
-    $item = $args[ 'item' ];
+add_action( 'nmgr_item_title_end', function ( $table ) {
+	// Get the current item in the table
+	$item = $table->get_row_object();
 
-    // Then let's get the product from the wishlist item
-    $product = $item->get_product();
+	// Get the item's product
+	$product = $item->get_product();
 
-    // Then we can get the custom field from the product
-    // For simplicity, let's just assume here that the custom field is the product price
-    $custom_field = $product->get_price();
+	// Get the custom field from the product
+	// For simplicity, let's just assume here that it is the product price
+	$custom_field = $product->get_price();
 
-    // Now let's display the custom field
-    echo '<div>' . __( 'Custom field - price: ' ) . esc_html( $custom_field ) . '</div>';
-}
-
-add_action( 'nmgr_item_view_after_title', 'my_nmgr_show_item_custom_field' );
+	// Display display the custom field
+	echo '<div>' . __( 'Custom field - price: ' ) . esc_html( $custom_field ) . '</div>';
+} );
 ```
