@@ -13,4 +13,9 @@ add_filter( 'nmgr_table_default_props', function ( $page, $table ) {
 }, 10, 2 );
 ```
 
-Other keys that can be used to sort the items are **purchased_quantity**, **cost**, **total_cost** and **title**.
+The full keys that can be used to sort the items are:
+* favourite
+* purchased_quantity
+* cost
+* total_cost
+* title
