@@ -14,8 +14,8 @@ add_filter( 'nmgr_table_default_props', function ( $page, $table ) {
 ```
 
 The full keys that can be used to sort the items are:
-* favourite
-* purchased_quantity
-* cost
-* total_cost
-* title
+* `favourite`
+* `purchased_quantity`
+* `cost`
+* `total_cost`
+* `title`
