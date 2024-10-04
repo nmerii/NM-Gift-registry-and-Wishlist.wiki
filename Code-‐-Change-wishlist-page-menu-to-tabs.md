@@ -1,4 +1,4 @@
-Add the following css to the page to change the menu to tabs.
+Add the following css to the wishlist page to change the menu to tabs.
 
 ```css
 
