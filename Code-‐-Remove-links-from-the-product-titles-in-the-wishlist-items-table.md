@@ -7,7 +7,7 @@ The titles of the products in the wishlist items table on the single wishlist pa
 add_filter( 'post_type_link', 'my_nmgr_remove_product_title_link', 10, 2 );
 
 function my_nmgr_remove_product_title_link( $link, $post ) {
-    if ( 'product' === $post->post_type && is_nmgr_wishlist() ) {
+    if ( 'product' === $post->post_type && false !== strpos( wp_get_referer(), nmgr_get_url() ) ) {
         $link = '';
     }
     return $link;
