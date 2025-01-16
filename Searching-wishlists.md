@@ -54,20 +54,6 @@ Examples of how this shortcode works:
 [nmgr_search title="Search results"]
 ```
 
-## Modifying the search results title
-The default search results title is “Search results for %s” where %s is the search query. A more accurate way of modifying the search results title which allows you to place the search query where you want is to use the general filter for the plugin’s archive results `nmgr_archive_title`. In the example below, the search results title is changed to “_Wishlists matching %s_” where _%s_ is the search query.
-
-```php
-add_filter( 'nmgr_archive_title', function ( $title ) {
-	if ( is_nmgr_search() ) {
-		$search_query = sanitize_text_field( $_GET[ 'nmgr_s' ] ?? '' );
-		$title = "Wishlists matching &quot;$search_query&quot;";
-	}
-	return $title;
-} );
-```
-
-
 
 
 
