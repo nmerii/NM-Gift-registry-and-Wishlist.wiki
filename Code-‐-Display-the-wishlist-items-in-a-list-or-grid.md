@@ -2,10 +2,7 @@ To display all wishlist items in grid mode by default on frontend:
 
 ```php
 add_action( 'wp', function () {
-	if ( function_exists( 'is_nmgr_wishlist_page' ) &&
-		is_nmgr_wishlist_page() &&
-		wc()->session &&
-		'grid' !== wc()->session->get( 'nmgr_items_display_mode' ) ) {
+	if ( wc()->session && 'grid' !== wc()->session->get( 'nmgr_items_display_mode' ) ) {
 		wc()->session->set( 'nmgr_items_display_mode', 'grid' );
 	}
 } );
