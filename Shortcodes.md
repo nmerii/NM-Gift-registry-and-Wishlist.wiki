@@ -1,3 +1,5 @@
+> Note that Blocks are available for all shortcodes and should be used if using the wordpress block editor.
+
 Below are the available plugin shortcodes:
 
 * `[nmgr_wishlist]`
