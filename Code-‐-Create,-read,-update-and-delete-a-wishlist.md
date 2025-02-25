@@ -1,6 +1,6 @@
 ## Create a wishlist
 ```php
-$wishlist = new NMGR_Wishlist();
+$wishlist = nmgr()->wishlist();
 $wishlist->set_title('My wedding list');
 $wishlist->set_first_name('John');
 $wishlist->set_last_name('Mark');
