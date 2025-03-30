@@ -4,7 +4,7 @@ In some situations the plugin displays toast notices such as the below.
 
 You can change the design of these notices to match you site design. 
 
-To do so first add the code below to keep the notices visible, as they fade away after a few seconds by default:
+To do so first add the code below to keep the notices visible, as they fade away after a few seconds by default.
 
 ```php
 add_filter( 'nmgr_toast_options', function ( $options ) {
@@ -15,7 +15,7 @@ add_filter( 'nmgr_toast_options', function ( $options ) {
 
 Next activate one of the notices on the page, either by clicking a button or performing an action.
 
-When the notice is show on the page you can them use the browser's developer tools to target the html and change its design. An example of the code you could add to do so is shown below:
+When the notice is shown you can then use the browser's developer tools to target its html and change its design. An example of the code you could add to do this is shown below:
 
 ```php
 add_action( 'wp_head', function () {
@@ -31,8 +31,8 @@ add_action( 'wp_head', function () {
 	<?php
 } );
 ```
-This code transforms the success notice above to look like below:
+This code transforms the success notice above to look like this:
 
 ![success](https://github.com/user-attachments/assets/8e00336e-61be-426a-bfcf-3ffed00a282d)
 
-When you have finished updating the notices with the new styles you can remove the first code you added above to keep the notices visible as it is no longer needed.
+When you have finished styling the notices you can remove the first code you added above to keep them visible as it is no longer needed.
