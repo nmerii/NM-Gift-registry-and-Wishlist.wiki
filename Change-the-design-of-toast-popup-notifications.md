@@ -6,7 +6,7 @@ You can change the design of these notices to match you site design.
 
 To do so first add the code below to keep the notices visible, as they fade away after a few seconds by default:
 
-```
+```php
 add_filter( 'nmgr_toast_options', function ( $options ) {
 	$options[ 'autohide' ] = false;
 	return $options;
@@ -17,7 +17,7 @@ Next activate one of the notices on the page, either by clicking a button or per
 
 When the notice is show on the page you can them use the browser's developer tools to target the html and change its design. An example of the code you could add to do so is shown below:
 
-```
+```php
 add_action( 'wp_head', function () {
 	?>
 	<style>
