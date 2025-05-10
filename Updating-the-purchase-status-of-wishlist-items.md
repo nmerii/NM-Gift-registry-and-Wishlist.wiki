@@ -12,8 +12,6 @@ The plugin updates the purchased quantity of the wishlist item only at specific 
 
 The third and final thing to know about how purchases are recorded is that the plugin only tracks the quantity of the wishlist item present in the paid order. It does not track the price paid for the item or any other detail about it. This means that the price may change or be set to zero, as is the case when the order is fully refunded, but as long as there is a valid quantity for the wishlist item in the order, say 1, this would still be recorded as a purchase.
 
-Essentially, wishlist item purchased quantities are tracked in a similar way to how WooCommerce tracks the stock levels of products in the order. So generally, if the stock level of a product (for products which have managed stock) which is also a wishlist item reduces in the order, the wishlist item is marked as purchased and its purchased quantity is increased. If the stock level increases, the wishlist item’s purchased quantity decreases and the action is treated as a refund of the reduced quantity of the wishlist item.
-
 ## Section 1: Order statuses that trigger an update of the wishist item purchased quantity.
 **Order status:** `Processing`, `Completed`  
 **Update:** Item purchased quantity for the order is increased or reduced. If increased, the item is set to purchased and if reduced, it is set to refunded and the refund action is triggered.
