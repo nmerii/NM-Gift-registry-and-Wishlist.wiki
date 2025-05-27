@@ -7,11 +7,12 @@ The titles of the products in the wishlist items table on the single wishlist pa
 add_filter( 'post_type_link', 'my_nmgr_remove_product_title_link', 10, 2 );
 
 function my_nmgr_remove_product_title_link( $link, $post ) {
-    if (function_exists('nmgr_get_url') && 
-    	'product' === $post->post_type && 
-    	false !== strpos( home_url() . $_SERVER['REQUEST_URI'], nmgr_get_url() ) ) {
-        $link = '';
-    }
-    return $link;
+	if ( 'product' === $post->post_type &&
+		(doing_action( 'nmgr_wishlist' ) || // for normal http requests
+		'nmgr_post_action' === ($_POST[ 'action' ] ?? '')) // for ajax requests
+	) {
+		$link = '';
+	}
+	return $link;
 }
 ```
