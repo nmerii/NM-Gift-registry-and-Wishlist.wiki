@@ -11,12 +11,13 @@ Below are the available plugin shortcodes:
   
 &nbsp;  
 ## [nmgr_wishlist]
-`[nmgr_wishlist id=1]`
+`[nmgr_wishlist id=1 type=gift-registry]`
 
 Displays specific content for a wishlist such as profile information, items, images and share links and allows users to add the wishlist items to the cart.
 
 Attributes accepted:
 * **id:** The id of the wishlist. If left blank the plugin attempts to get the id from the global wishlist variable, post object, or database.
+* **type:** The type of wishlist. Values are "gift-registry" or "wishlist". The default is "gift-registry".
 
 &nbsp;  
 ## [nmgr_archive]
