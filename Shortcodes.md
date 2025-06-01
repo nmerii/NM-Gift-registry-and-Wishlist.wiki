@@ -8,6 +8,7 @@ Below are the available plugin shortcodes:
 * `[nmgr_search_form]`
 * `[nmgr_search_results]`
 * `[nmgr_add_to_wishlist]`
+* `[nmgr_cart]`
   
 &nbsp;  
 ## [nmgr_wishlist]
@@ -40,6 +41,15 @@ Displays the button for adding a product to the user’s wishlist.
 Attributes accepted:
 * **id:** The product id. If left blank the plugin attempts to get the id from the global product variable or post object.
 * **type:** The type of wishlist ot add the product to. Options are “gift-registry” or “wishlist”. If left blank, the plugin adds the product to the gift registry by default.
+
+&nbsp;  
+## [nmgr_cart]
+`[nmgr_cart type=gift-registry]`
+
+Displays the wishlist icon showing how many items are in the wishlist.
+
+Attributes accepted:
+* **type:** The type of wishlist ot add the product to. Options are “gift-registry” or “wishlist”. Default is "gift-registry".
 
 &nbsp;  
 ## [nmgr_search]
